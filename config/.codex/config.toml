@@ -5,11 +5,19 @@ sandbox_mode = "danger-full-access"
 approval_policy = "on-request"
 [tui]
 screen_reader_detection_done = true
-status_line = ["model-with-reasoning", "current-dir", "thread-name", "five-hour-limit", "weekly-limit"]
+status_line = ["model-with-reasoning", "current-dir", "thread-name", "five-hour-limit", "weekly-limit", "context-remaining"]
 status_line_use_colors = true
 
 notifications = true
 notification_method = "bel"
 notification_condition = "always"
+theme = "ansi"
+
+[notice]
+hide_rate_limit_model_nudge = true
+
+[mcp_servers.magpie]
+url = "https://must77.me:9500/mcp/magpie/hub"
+http_headers = { "x-api-key" = "REPLACE_WITH_YOUR_MAGPIE_KEY" }
 
 

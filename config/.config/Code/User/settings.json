@@ -2,5 +2,12 @@
   "chat.agentHost.byokModels.enabled": true,
   "chat.byokUtilityModelDefault": "mainAgent",
   "chat.utilityModel": "customendpoint/glm-5.3-flash",
-  "chat.utilitySmallModel": "customendpoint/glm-5.3-flash"
+  "chat.utilitySmallModel": "customendpoint/glm-5.3-flash",
+  "remote.SSH.defaultExtensions": [
+    "ms-python.python",
+    "ms-toolsai.jupyter-renderers",
+    "ms-toolsai.jupyter-keymap",
+    "ms-toolsai.jupyter"
+  ],
+  "workbench.browser.showInTitleBar": true
 }

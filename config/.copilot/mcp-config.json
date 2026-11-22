@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "magpie": {
+      "type": "http",
+      "url": "https://must77.me:9500/mcp/magpie/hub?tools=on-demand",
+      "headers": {
+        "x-api-key": "REPLACE_WITH_YOUR_MAGPIE_KEY"
+      },
+      "tools": [
+        "*"
+      ]
+    }
+  }
+}
