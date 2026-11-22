@@ -181,20 +181,13 @@
   },
   "mcp": {
     "servers": {
-      "magpie-image": {
+      "magpie": {
         "type": "remote",
-        "url": "https://must77.me:9500/mcp/magpie/image",
+        "url": "https://must77.me:9500/mcp/magpie/hub",
         "headers": {
           "x-api-key": "REPLACE_WITH_YOUR_MAGPIE_KEY"
         },
-        "codemode": false
-      },
-      "magpie-search": {
-        "type": "remote",
-        "url": "https://must77.me:9500/mcp/magpie/web-search",
-        "headers": {
-          "x-api-key": "REPLACE_WITH_YOUR_MAGPIE_KEY"
-        }
+        "codemode": true
       }
     }
   }
