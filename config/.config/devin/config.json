@@ -9,9 +9,15 @@
   "theme_mode": "dark",
   "permission_mode": "dangerous",
   "agent": {
-    "model": "swe-2-flash-medium",
+    "model": "gemini-4-hydrogen-high",
     "preferred_family_models": {
-      "swe-2-flash": "swe-2-flash-medium"
+      "gpt-6-2-astra": "gpt-6-2-astra-xhigh",
+      "swe-2-flash": "swe-2-flash-medium",
+      "gemini-4-hydrogen": "gemini-4-hydrogen-high",
+      "claude-opus-5-5": "claude-opus-5-5-high",
+      "gemini-4-carbon": "gemini-4-carbon-high",
+      "swe-2-1": "swe-2-1-xhigh",
+      "fusion": "fusion-claude-opus-5-5-high-sidekick-swe-2-1-medium"
     }
   }
 }

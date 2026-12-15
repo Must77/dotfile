@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "magpie": {
+      "url": "https://must77.me:9500/mcp/magpie/hub",
+      "transport": "http",
+      "headers": {
+        "x-api-key": "REPLACE_WITH_YOUR_MAGPIE_KEY"
+      }
+    }
+  }
+}

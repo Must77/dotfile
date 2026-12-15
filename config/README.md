@@ -9,6 +9,9 @@
 - `.config/Code/User/chatLanguageModels.json`：VS Code Copilot Chat 的 BYOK 自定义端点（magpie 网关，模型为四个 `group/` 名字，effort 档位 high/max）。**注意**：VS Code ≥1.145 里 `apiKey` 是 `secret` 属性，明文 key 会被当成 `${input:chat.lm.secret.*}` 引用解析成空，导致 Magpie 返回 401 `no API key was sent`。key 必须通过 `Chat: Manage Language Models` → `magpie` 组 → `Update API Key` 输入，文件会被改写成 `${input:chat.lm.secret.<本机随机 id>}`，真实 key 存进系统 keyring
 - `.config/Code/User/settings.json`：VS Code 编辑器/Chat 设置（BYOK 显示开关、utility 模型固定为 GLM 5.3 Flash、远程 SSH 默认扩展、浏览器标题栏），**不是 MCP 配置**
 - `.copilot/mcp-config.json`：VS Code Copilot 的原生 MCP 配置（`mcpServers` 格式），走 Magpie hub 的按需地址 `https://must77.me:9500/mcp/magpie/hub?tools=on-demand`，是 VS Code 侧 MCP 的唯一信源
+- `.config/devin/config.json`：Devin CLI 主配置（org、主题、`permission_mode: dangerous`、默认模型与 preferred family models）
+- `.config/devin/mcp_config.json`：Devin 的 MCP 配置（`mcpServers` 格式），同样走 Magpie hub，入库 key 用 `REPLACE_WITH_YOUR_MAGPIE_KEY` 占位
+- `.config/devin/agents/{executor,judge,scout}.md`：Devin 自定义子代理提示词与模型选择
 
 **MCP 信源**：VS Code 侧只维护 `.copilot/mcp-config.json`；`.config/Code/User/settings.json` 只是编辑器/Chat 设置，不承载 MCP。
 
